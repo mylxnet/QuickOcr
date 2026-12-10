@@ -26,7 +26,7 @@ QuickOcr 是一个常驻系统托盘的 Windows 屏幕文字识别（OCR）小�
 
 识别默认走本地 Tesseract 引擎，离线可用、完全免费；也支持切换到你自己的 HTTP OCR 接口。
 
-# 此工具不再维护，替代产品：截图识别工具（8.96M），请移步前往https://github.com/mylxnet/SnapLite。
+# 此工具不再维护，替代产品：截图识别工具（8.96M），请移步前往 https://github.com/mylxnet/SnapLite 。
 ## 工作流程
 
 ```mermaid
