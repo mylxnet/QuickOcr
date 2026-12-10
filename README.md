@@ -9,8 +9,8 @@
 
   ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)
   ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?logo=windows&logoColor=white)
-  [![Release](https://img.shields.io/github/v/release/mylxnet/QuickOcr?label=release)](https://github.com/mylxnet/QuickOcr/releases/latest)
-  [![License](https://img.shields.io/badge/license-MIT-green)](#许可)
+  [![发布版本](https://img.shields.io/github/v/release/mylxnet/QuickOcr?label=release)](https://github.com/mylxnet/QuickOcr/releases/latest)
+  [![许可证](https://img.shields.io/badge/license-MIT-green)](#许可)
   [![Stars](https://img.shields.io/github/stars/mylxnet/QuickOcr?color=yellow)](https://github.com/mylxnet/QuickOcr/stargazers)
 
   [下载安装](#下载安装) · [使用](#使用) · [设置](#设置) · [自定义 API](#自定义-http-api-约定) · [开发](#开发) · [常见问题](#常见问题)
@@ -26,6 +26,7 @@ QuickOcr 是一个常驻系统托盘的 Windows 屏幕文字识别（OCR）小�
 
 识别默认走本地 Tesseract 引擎，离线可用、完全免费；也支持切换到你自己的 HTTP OCR 接口。
 
+# 此工具不再维护，替代产品：截图识别工作。前往https://github.com/mylxnet/SnapLite。
 ## 工作流程
 
 ```mermaid
